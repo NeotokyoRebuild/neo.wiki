@@ -31,3 +31,5 @@ Then to setup the game configuration for NT;RE, in `hammerplusplus_gameconfig.tx
 ```
 
 Finally, instead of the custom "Run Map [Expert]" configuration set for (original) NEOTOKYO, just use the "Default" configuration and uncheck the final stage where it tries to run the game.
+
+For naming the maps, instead of using `nt_` for prefix, use `ntre_`.
