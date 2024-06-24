@@ -1,4 +1,4 @@
 # NEOTOKYO Rebuild Wiki
 
 ## Mapping
-* [[Setting up Hammer++ for NT;RE]]
+* [[Setting up HammerPlusPlus for NT;RE]]
