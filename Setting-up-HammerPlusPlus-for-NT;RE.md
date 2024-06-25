@@ -21,7 +21,7 @@ Then to setup the game configuration for NT;RE, in `hammerplusplus_gameconfig.tx
 				"Light"		"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Multiplayer\bin\vrad.exe"
 				"GameExeDir"		"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Multiplayer"
 				"MapDir"		"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Multiplayer\sourcesdk_content\sourcetest\mapsrc"
-				"BSPDir"		"C:\Program Files (x86)\Steam\steamapps\common\NEOTOKYO\NeotokyoSource\maps"
+				"BSPDir"		"C:\Program Files (x86)\Steam\steamapps\sourcemods\neo\maps"
 				"PrefabDir"		"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Multiplayer\bin\Prefabs"
 				"CordonTexture"		"tools\toolsskybox"
 				"MaterialExcludeCount"		"0"
