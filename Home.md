@@ -4,4 +4,4 @@
 * [[Memory dump file (Windows)]]
 
 ## Mapping
-* [[Setting up HammerPlusPlus for NT;RE]]
+* [[Setting up HammerPlusPlus for NT;RE (Sourcemod Version)]]
